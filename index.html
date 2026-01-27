@@ -379,8 +379,9 @@
         <script src="lib/owlcarousel/owl.carousel.min.js"></script>
         
      <!-- Javascript -->
-        <script src="js/main.js"></script>
+        <script src="/js/main.js"></script>
         <script>
+            document.addEventListener("DOMContentLoaded", function() {
             var tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'));
             var tooltipList = tooltipTriggerList.map(function (tooltipTriggerEl) {
                 return new bootstrap.Tooltip(tooltipTriggerEl);
@@ -406,6 +407,7 @@
                     }
                 });
             }, { offset: '75%' });
+        });
         </script>
 </body>
 </html>
