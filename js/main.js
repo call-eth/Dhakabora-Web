@@ -108,3 +108,33 @@
 
 })(jQuery);
 
+// Manufacturing Accordion Toggle Function
+function toggleAccordion(element) {
+    // Prevent event bubbling when clicking the toggle button
+    if (event) event.stopPropagation();
+    
+    let accordionItem;
+    
+    // Determine which accordion-item to toggle based on clicked element
+    if (element.classList.contains('accordion-item')) {
+        accordionItem = element;
+    } else {
+        accordionItem = element.closest('.accordion-item');
+    }
+    
+    if (!accordionItem) return;
+    
+    const allItems = document.querySelectorAll('.accordion-item');
+    const isCurrentlyOpen = accordionItem.classList.contains('open');
+    
+    // Close all items first
+    allItems.forEach(item => {
+        item.classList.remove('open');
+    });
+    
+    // Toggle current item only if it wasn't already open
+    if (!isCurrentlyOpen) {
+        accordionItem.classList.add('open');
+    }
+}
+

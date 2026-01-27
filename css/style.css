@@ -14,7 +14,7 @@
 .text-primary {
     color: var(--bs-primary) !important;
 }
-.body{
+body{
     font-family:'Inter',sans-serif;
 }
 /*** Spinner Start ***/
