@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Dhakabora Engineering-Request Order</title>
+        <meta content="width=device-width, initial-scale=1.0" name="viewport">
+        <meta content="" name="keywords">
+        <meta content="" name="description">
+
+        <!-- Google Web Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inter:slnt,wght@-10..0,100..900&display=swap" rel="stylesheet">
+        <!-- Icon Font Stylesheet -->
+        <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css"/>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+        <!-- Favicon -->
+        <link rel="icon" type="image/png" href="favicon/favicon-96x96.png" sizes="96x96" />
+        <link rel="icon" type="image/svg+xml" href="favicon/favicon.svg" />
+        <link rel="shortcut icon" href="favicon/favicon.ico" />
+        <link rel="apple-touch-icon" sizes="180x180" href="favicon/apple-touch-icon.png" />
+        <meta name="apple-mobile-web-app-title" content="MyWebSite" />
+        <link rel="manifest" href="favicon/site.webmanifest" />
+
+       <!-- Libraries Stylesheet -->
+        <link rel="stylesheet" href="lib/animate/animate.min.css"/>
+        <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet">
+        <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+
+
+        <!-- Customized Bootstrap Stylesheet -->
+        <link href="css/bootstrap.min.css" rel="stylesheet">
+
+        <!-- Template Stylesheet -->
+        <link href="css/style.css" rel="stylesheet">
+        <link href="css/request.css" rel="stylesheet">
+</head>
+<body>
+       <div id="spinner" class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+            <div class="spinner-border text-primary" style="width: 3rem; height: 3rem;" role="status">
+            </div>
+        </div> 
+        <!-- Spinner End -->
+   
+        
+          <!-- Topbar Start -->
+        <div class=" container-fluid topbar px-0 px-lg-4 bg-dark py-1 d-none d-lg-block">
+            <div class="container">
+                <div class="row gx-0 align-items-center">
+                    <div class="col-lg-10 text-center text-lg-start mb-lg-0">
+                        <div class="d-flex flex-wrap align-items-center">
+                             <!-- Phone -->
+                            <div class="border-end border-white pe-3">   
+            <a href="tel:+251943858585" class="text-white"><i class="bi bi-telephone-fill text-white me-2"></i> 0943858585 / <a href="tel:+251979858585" class="text-white">0979858585
+            </a>
+                            </div>
+                            <!-- email -->
+                            <div class="ps-3 border-end border-white pe-3 ">
+                                <a href="mailto:info@dhakaboraengineering.com" class="text-white"><i class="fas fa-envelope text-white me-2"></i>info@dhakaboraengineering.com</a>
+                            </div>
+                            <!-- Location -->
+                            <div class="ps-3 align-items-center d-flex">
+                                <i class="fas fa-map-marker-alt text-white me-2"></i>
+                                <div><a href="#" class="text-white">22, about 150m from Golagul-Sholla Road</a>
+                                     <br>
+                                <span class=" text-white">Hawassa | Adama </span> 
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-2 text-center text-lg-end">
+                        <div class="d-flex justify-content-end">
+                            <!-- icons -->
+                            <div class="d-flex">
+                                <a class="btn p-0 text-white me-3" href="#"><i class="fab fa-tiktok"></i></a>
+                                <a class="btn p-0 text-white me-3" href="#"><i class="fab fa-telegram"></i></a>
+                                <a class="btn p-0 text-white me-3" href="#"><i class="fab fa-linkedin-in"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Topbar End -->
+         
+
+        <!-- Navbar Start -->
+        <div class="container-fluid nav-bar px-0 px-lg-4 py-lg-0">
+            <div class="container">
+                <nav class="navbar navbar-expand-lg navbar-light"> 
+                    <a class="navbar-brand" href="index.html">
+      <img src="logo/logo.svg" alt="Bootstrap" width="180" height="180">
+    </a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+                        <span class="fa fa-bars"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarCollapse">
+
+                        <div class="navbar-nav ">
+                            <a href="index.html" class="nav-item nav-link active">Home</a>
+                            <a href="aboutus.html" class="nav-item nav-link">About Us</a>
+                            <a href="manufacturing.html" class="nav-item nav-link">Manufacturing</a>
+                            <a href="coffee.html" class="nav-item nav-link">Coffee Export</a>
+                            <a href="gallery.html" class="nav-item nav-link">Gallery</a>
+                            <a href="contact.html" class="nav-item nav-link">Contact Us</a>
+                            <div class="nav-btn">
+                                <a href="request.html" class="btn btn-primary rounded-pill py-2 px-4 ms-3 flex-shrink-0"> Request Order</a>
+                            </div>
+                        </div>
+                    </div>
+                </nav>
+            </div>
+        </div>
+        <!-- Navbar End -->
+
+         <!-- Header Start -->
+            <div class="container-fluid bg-breadcrumb">
+                <div class="container text-center py-4">
+                    <h4 class="text-white display-3 mb-2 wow fadeInDown" data-wow-delay="0.1s">About Us</h4>
+                    <ol class="breadcrumb d-flex justify-content-center mb-0 wow fadeInDown" data-wow-delay="0.3s">
+                        <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                        <li class="breadcrumb-item active text-secondary">About</li>
+                    </ol>    
+                </div>
+            </div>
+            <!-- Header End -->
+
+    <!-- Header Start -->
+    <div class="container-fluid bg-light py-5">
+        <div class="container py-5">
+            <div class="row g-5 align-items-center">
+                <div class="col-lg-12">
+                    <h1 class="display-4 mb-4">Looking To Order Our Aluminum And Coffee?</h1>
+                    <p class="fs-5 mb-4">Fill out the form below, and our team will contact you with details, pricing, and send you a proforma invoice.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Header End -->
+
+    <!-- Request Form Start -->
+    <div class="container py-5">
+        <div class="row">
+            <div class="col-lg-8 mx-auto">
+                <div class="bg-light p-5 rounded">
+                    <form id="requestForm" action="process_request.php" method="POST" enctype="multipart/form-data">
+                        <div class="row g-3">
+                            <!-- Full Name -->
+                            <div class="col-md-6">
+                                <label for="fullName" class="form-label fw-bold">Full Name <span class="text-danger">*</span></label>
+                                <input type="text" class="form-control" id="fullName" name="fullName" placeholder="e.g., Abebe Kebede" required>
+                                <div class="invalid-feedback">
+                                    Please provide a valid full name.
+                                </div>
+                            </div>
+
+                            <!-- Phone Number -->
+                            <div class="col-md-6">
+                                <label for="phone" class="form-label fw-bold">Phone Number <span class="text-danger">*</span></label>
+                                <input type="tel" class="form-control" id="phone" name="phone" placeholder="e.g., +251 912 34 56 78" required>
+                                <div class="invalid-feedback">
+                                    Please provide a valid phone number.
+                                </div>
+                            </div>
+
+                            <!-- Company Name -->
+                            <div class="col-md-6">
+                                <label for="company" class="form-label fw-bold">Company Name <span class="text-muted">(optional)</span></label>
+                                <input type="text" class="form-control" id="company" name="company" placeholder="e.g., Addis Construction Plc">
+                            </div>
+
+                            <!-- Email Address -->
+                            <div class="col-md-6">
+                                <label for="email" class="form-label fw-bold">Email Address <span class="text-muted">(optional)</span></label>
+                                <input type="email" class="form-control" id="email" name="email" placeholder="e.g., abekekebede@gmail.com">
+                            </div>
+
+                            <!-- Order Details -->
+                            <div class="col-12">
+                                <label for="orderDetails" class="form-label fw-bold">Describe Your Order Request <span class="text-danger">*</span></label>
+                                <small class="text-muted d-block mb-2">(Please include details like the type of product, quantity, size, color, or any special requirements)</small>
+                                <textarea class="form-control" id="orderDetails" name="orderDetails" rows="5" placeholder="Enter your details here" required></textarea>
+                                <div class="invalid-feedback">
+                                    Please provide order details.
+                                </div>
+                            </div>
+
+                            <!-- File Upload -->
+                            <div class="col-12">
+                                <label for="file" class="form-label fw-bold">Upload file <span class="text-muted">(optional)</span></label>
+                                <div class="border-2 border-dashed rounded-3 p-5 text-center" id="dropZone">
+                                    <i class="fas fa-cloud-upload-alt fa-3x text-primary mb-3"></i>
+                                    <p class="mb-2">Drop here to attach or upload</p>
+                                    <small class="text-muted">Max size: 5GB</small>
+                                    <input type="file" class="form-control d-none" id="file" name="file">
+                                </div>
+                            </div>
+
+                            <!-- Submit Button -->
+                            <div class="col-12">
+                                <button type="submit" class="btn btn-primary btn-lg w-100 py-3 mt-3">
+                                    <i class="fas fa-paper-plane me-2"></i>Send Request
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+                    <div id="successMessage" class="alert alert-success mt-3" style="display: none;">
+                        <i class="fas fa-check-circle me-2"></i>Your request has been sent successfully! We'll contact you soon.
+                    </div>
+                    <div id="errorMessage" class="alert alert-danger mt-3" style="display: none;">
+                        <i class="fas fa-exclamation-circle me-2"></i>An error occurred. Please try again.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Request Form End -->
+
+   <!-- Footer Start -->
+        <div class="container-fluid footer py-4 wow fadeIn" data-wow-delay="0.2s">
+            <div class="container">
+                <div class="row g-2">
+                    <div class="col-md-6 col-lg-4 col-xl-4">
+                        <div class="footer-item  me-3">
+                            <a href="index.html" class="p-0">
+                                <img src="logo/white logo.svg" alt="Logo">
+                            </a>
+                            <p class="my-3 text-light">Dhakabora Engineering is a leading Ethiopian company specializing in the manufacturing and supply of high-quality aluminum profiles, composite panels, and modern architectural finishes. With our state-of-the-art production facility in Sendafa and branches in Addis Ababa, Hawassa, and Adama.</p>
+                            <div class="d-flex">
+                                <a class="btn btn-light btn-sm-square rounded-circle me-3" href="#"><i class="fab fa-tiktok text-primary"></i></a>
+                                <a class="btn btn-light btn-sm-square rounded-circle me-3" href="#"><i class="fab fa-telegram text-primary"></i></a>
+                                <a class="btn btn-light btn-sm-square rounded-circle me-0" href="#"><i class="fab fa-linkedin-in text-primary"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4 col-xl-3">
+                        <div class="footer-item">
+                            <h4 class="text-white mb-2 text-center">Quick Links</h4>
+                            <a href="#"><i class="fas fa-angle-right " style="padding-left: 100px;"></i> Home</a>
+                            <a href="#"><i class="fas fa-angle-right" style="padding-left: 100px;"></i> About us </a>
+                            <a href="#"><i class="fas fa-angle-right " style="padding-left: 100px;"></i> Manufacturing</a>
+                            <a href="#"><i class="fas fa-angle-right " style="padding-left: 100px;"></i> Coffee Export</a>
+                            <a href="#"><i class="fas fa-angle-right " style="padding-left: 100px;"></i> Gallery</a>
+                            <a href="#"><i class="fas fa-angle-right " style="padding-left: 100px;"></i> Contact us</a>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4 col-xl-5">
+                        <div class="footer-item ms-5 ps-2">
+                            <h4 class="text-white mb-2">Contact Info</h4>
+                                <div class="d-flex align-items-center mb-2">
+                                <i class="fa fa-map-marker-alt text-white me-2 mt-1"></i>
+                                <div>
+                                    <p class="text-white mb-0"><span style="font-weight: bold;">Head Office</span>: 22,Misrak Atekalay, Infront of Poly-Technic College</p>
+                                    <p class="text-white mb-0">22, about 150m from Golagul-Sholla Road</p>
+                                </div>
+                            </div>
+                
+                            <div class="d-flex align-items-center mb-2">
+                                <i class="fas fa-envelope text-light me-2"></i>
+                                <p class="text-white mb-0">info@dhakaboraengineering.com</p>
+                            </div>
+                            <div class="d-flex align-items-center">
+                                <i class="fa fa-phone-alt text-white me-2 mt-1"></i>
+                                <div>
+                                    <p class="text-white mb-0">0979 85 85 85</p>
+                                    <p class="text-white mb-0">0943 85 85 85</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Footer End -->
+        
+        <!-- Copyright Start -->
+        <div class="container-fluid copyright py-2">
+            <div class="container">
+                <div class="row g-4 align-items-center">
+                    <div class="col-md-6 text-center text-md-start mb-md-0">
+                        <span class="text-light"><a href="#" class="text-light"><i class="fas fa-copyright text-white me-2"></i><span class="border-bottom">Dhakabora Engineering</span></a>, All right reserved.</span>
+                    </div>
+                    <div class="col-md-6 text-center text-md-end text-white">
+                        Website Design & Development by: <a class="border-bottom text-white" href="#">Betelhem Gezahegn</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Copyright End -->
+
+         <!-- Back to Top -->
+        <a href="#" class="btn btn-primary btn-lg-square rounded-circle back-to-top"><i class="fa fa-arrow-up"></i></a>  
+
+    <!-- JavaScript Libraries -->
+        <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+        <script src="lib/wow/wow.min.js"></script>
+        <script src="lib/easing/easing.min.js"></script>
+        <script src="lib/waypoints/waypoints.min.js"></script>
+        <script src="lib/counterup/counterup.min.js"></script>
+        <script src="lib/lightbox/js/lightbox.min.js"></script>
+        <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+
+    <!-- Form Handling Script -->
+    <script>
+        // Drag and drop file upload
+        const dropZone = document.getElementById('dropZone');
+        const fileInput = document.getElementById('file');
+
+        dropZone.addEventListener('click', () => fileInput.click());
+
+        dropZone.addEventListener('dragover', (e) => {
+            e.preventDefault();
+            dropZone.classList.add('bg-light');
+        });
+
+        dropZone.addEventListener('dragleave', () => {
+            dropZone.classList.remove('bg-light');
+        });
+
+        dropZone.addEventListener('drop', (e) => {
+            e.preventDefault();
+            dropZone.classList.remove('bg-light');
+            fileInput.files = e.dataTransfer.files;
+        });
+
+        // Form submission
+        document.getElementById('requestForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            // Validate form
+            if (!this.checkValidity() === false) {
+                e.stopPropagation();
+            }
+
+            this.classList.add('was-validated');
+
+            if (this.checkValidity()) {
+                const formData = new FormData(this);
+                
+                fetch('process_request.php', {
+                    method: 'POST',
+                    body: formData
+                })
+                .then(response => response.json())
+                .then(data => {
+                    if (data.success) {
+                        document.getElementById('successMessage').style.display = 'block';
+                        document.getElementById('errorMessage').style.display = 'none';
+                        document.getElementById('requestForm').reset();
+                        document.getElementById('requestForm').classList.remove('was-validated');
+                        
+                        // Scroll to success message
+                        document.getElementById('successMessage').scrollIntoView({ behavior: 'smooth' });
+                        
+                        // Hide success message after 5 seconds
+                        setTimeout(() => {
+                            document.getElementById('successMessage').style.display = 'none';
+                        }, 5000);
+                    } else {
+                        document.getElementById('errorMessage').style.display = 'block';
+                        document.getElementById('successMessage').style.display = 'none';
+                    }
+                })
+                .catch(error => {
+                    console.error('Error:', error);
+                    document.getElementById('errorMessage').style.display = 'block';
+                    document.getElementById('successMessage').style.display = 'none';
+                });
+            }
+        });
+    </script>
+</body>
+</html>
